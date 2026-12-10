@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/logo.png" alt="ByteSweep" width="420">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo-light.png" alt="ByteSweep" width="460">
+  </picture>
 </p>
 
 # ByteSweep downloads
