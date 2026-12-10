@@ -1,0 +1,34 @@
+# ByteSweep downloads
+
+**ByteSweep** is a fast, safe PC cleaner for Windows 10/11 and macOS (Apple Silicon and Intel). It finds junk, shows where your space went, and clears it only after you have seen a preview.
+
+This repository only hosts the installers. There is no source code here.
+
+Website: _coming soon_
+
+## Download (v0.1.0)
+
+| Platform | File |
+| --- | --- |
+| Windows installer (x64) | [ByteSweep-0.1.0-win-x64-setup.exe](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-win-x64-setup.exe) |
+| Windows portable (x64) | [ByteSweep-0.1.0-win-x64-portable.exe](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-win-x64-portable.exe) |
+| macOS, Apple Silicon | [ByteSweep-0.1.0-mac-arm64.dmg](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-mac-arm64.dmg) |
+| macOS, Intel | [ByteSweep-0.1.0-mac-x64.dmg](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-mac-x64.dmg) |
+
+SHA-256 checksums are in [`SHA256SUMS.txt`](SHA256SUMS.txt).
+
+## First launch (the builds are not code-signed yet)
+
+**Windows:** SmartScreen may show "Windows protected your PC". Click **More info**, then **Run anyway**.
+
+**macOS:** drag ByteSweep to Applications, then run this once in Terminal:
+
+```bash
+xattr -cr /Applications/ByteSweep.app
+```
+
+## Good to know
+
+- Everything runs on your device. ByteSweep has no tracking and no accounts.
+- Every clean starts with a preview. Caches are removed permanently (apps rebuild them); your own files always go to the system Trash.
+- Clearing the Windows system temp folder needs ByteSweep to run as administrator; otherwise it skips those files and tells you.

@@ -1,0 +1,4 @@
+c61b5b51c85eefcdd5c743188c145e85659acfff98eda6d2d151d4323e1bcb04  ByteSweep-0.1.0-mac-arm64.dmg
+3f538bb571fceb4fdef925c49b5599221906db0fcea44663bcc10a17e2190839  ByteSweep-0.1.0-mac-x64.dmg
+411e1decc0e86de884b483d970e727b9a601907e9a56f59d4384c18da1cc0a65  ByteSweep-0.1.0-win-x64-portable.exe
+e4765ff892a7b9380db86061b6a1d09366ee9a8c24daef33bfa38a17d3e85357  ByteSweep-0.1.0-win-x64-setup.exe
