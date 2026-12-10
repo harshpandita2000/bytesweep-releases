@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="ByteSweep" width="420">
+</p>
+
 # ByteSweep downloads
 
 **ByteSweep** is a fast, safe PC cleaner for Windows 10/11 and macOS (Apple Silicon and Intel). It finds junk, shows where your space went, and clears it only after you have seen a preview.
