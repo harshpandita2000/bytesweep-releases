@@ -6,14 +6,14 @@ This repository only hosts the installers. There is no source code here.
 
 Website: https://bytesweep-lyart.vercel.app
 
-## Download (v0.1.0)
+## Download (v0.1.1)
 
 | Platform | File |
 | --- | --- |
-| Windows installer (x64) | [ByteSweep-0.1.0-win-x64-setup.exe](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-win-x64-setup.exe) |
-| Windows portable (x64) | [ByteSweep-0.1.0-win-x64-portable.exe](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-win-x64-portable.exe) |
-| macOS, Apple Silicon | [ByteSweep-0.1.0-mac-arm64.dmg](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-mac-arm64.dmg) |
-| macOS, Intel | [ByteSweep-0.1.0-mac-x64.dmg](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.0/ByteSweep-0.1.0-mac-x64.dmg) |
+| Windows installer (x64) | [ByteSweep-0.1.1-win-x64-setup.exe](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.1/ByteSweep-0.1.1-win-x64-setup.exe) |
+| Windows portable (x64) | [ByteSweep-0.1.1-win-x64-portable.exe](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.1/ByteSweep-0.1.1-win-x64-portable.exe) |
+| macOS, Apple Silicon | [ByteSweep-0.1.1-mac-arm64.dmg](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.1/ByteSweep-0.1.1-mac-arm64.dmg) |
+| macOS, Intel | [ByteSweep-0.1.1-mac-x64.dmg](https://github.com/harshpandita2000/bytesweep-releases/releases/download/v0.1.1/ByteSweep-0.1.1-mac-x64.dmg) |
 
 SHA-256 checksums are in [`SHA256SUMS.txt`](SHA256SUMS.txt).
 

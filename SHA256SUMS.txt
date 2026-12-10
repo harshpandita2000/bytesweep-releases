@@ -1,4 +1,4 @@
-c61b5b51c85eefcdd5c743188c145e85659acfff98eda6d2d151d4323e1bcb04  ByteSweep-0.1.0-mac-arm64.dmg
-3f538bb571fceb4fdef925c49b5599221906db0fcea44663bcc10a17e2190839  ByteSweep-0.1.0-mac-x64.dmg
-411e1decc0e86de884b483d970e727b9a601907e9a56f59d4384c18da1cc0a65  ByteSweep-0.1.0-win-x64-portable.exe
-e4765ff892a7b9380db86061b6a1d09366ee9a8c24daef33bfa38a17d3e85357  ByteSweep-0.1.0-win-x64-setup.exe
+57a66a98a88a4c7afec03d9e070be886e3ea1a4a3f1537ce50b3f6622a1983b5  ByteSweep-0.1.1-mac-arm64.dmg
+3db5346cb657dd9fe8032b3e38eef42f89bbc05fd746656b8b0d501be7b94249  ByteSweep-0.1.1-mac-x64.dmg
+f0a81a6ad9efc26ccd7079b1899ee0662296ded840ee82eb983306504ce653cf  ByteSweep-0.1.1-win-x64-portable.exe
+a67f2dba164e6174ceecdf49269b88acd63529c754f70cd6c95b5ad5c223c9a7  ByteSweep-0.1.1-win-x64-setup.exe
