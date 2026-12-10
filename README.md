@@ -4,7 +4,7 @@
 
 This repository only hosts the installers. There is no source code here.
 
-Website: _coming soon_
+Website: https://bytesweep-lyart.vercel.app
 
 ## Download (v0.1.0)
 
